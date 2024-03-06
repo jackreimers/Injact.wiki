@@ -17,7 +17,7 @@ public class MyInstaller : Installer
 ```
 
 > **Warning**  
-> You **must** call `Finalise` on each binding.  
+> `Finalise` needs to be called on each binding.  
 
 Below are all the available methods and their use cases.
 
