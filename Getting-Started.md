@@ -20,18 +20,10 @@ There should never be more than one context in a scene.
 > If you are using `Inject Into Nodes` or `Search For Installers` the container will need to search the entire scene tree which will not be performant on larger projects.  
 > Consider manually setting nodes and installers if you are experiencing performance issues.
 
-`Nodes`  
+`Inject Targets`  
 - A list of nodes to be injected into at startup.
 - Leave empty if using `Search for Nodes`.
 
 `Installers`  
 - A list of the node installers to be used by the context, see [Installers](Installers) for more information.
 - Leave empty if using `Search for Installers`.
-  
-`Logging Levels`
-- Used to set the logging level of the container.
-- Default: `none`
-  
-`Profiling Level`
-- Used to set the profiling level of the container.
-- Default: `none`
