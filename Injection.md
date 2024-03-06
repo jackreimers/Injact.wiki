@@ -14,7 +14,7 @@ There are different use cases for each type, but ultimately it is up to you whic
 
 #### Limitations️
 - Constructor injection **is not** supported for Godot nodes.
-- Injection will not occur if an object is created using `new` instead of being created by the container - see [Factories](#-factories) for more information.
+- Injection will not occur if an object is created using `new` instead of being created by the container - a [factory](factories) must be used.
 
 #### Constructor Injection
 > **Warning**  
