@@ -6,6 +6,9 @@
 #### [🧩 Context](getting-started#-context)
 #### [⚙️ Settings](getting-started#-settings)
 
+# General
+#### [📝 Logging](logging)
+
 # Installers
 #### [✨ Creating an Installer](installers#-creating-an-installer)
 #### [✨ Creating Bindings](installers#-creating-bindings)
