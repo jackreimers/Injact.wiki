@@ -25,7 +25,7 @@ There should never be more than one context in a scene.
 - Leave empty if using `Search for Nodes`.
 
 `Installers`  
-- A list of the node installers to be used by the context, see [Installers](#-installers) for more information.
+- A list of the node installers to be used by the context, see [Installers](Installers) for more information.
 - Leave empty if using `Search for Installers`.
   
 `Logging Levels`
