@@ -1,5 +1,5 @@
 # Overview
-### [❓ About Injact](home#-about-injact)
+### [❓ About Injact](overview#-about-injact)
 
 # Getting Started
 ### [🛠️ Project Setup](getting-started#-project-setup)
