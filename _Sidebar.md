@@ -1,2 +1,2 @@
 # Overview
-[❓ About Injact](Home#-about-injact)
+### [❓ About Injact](Home#-about-injact)
