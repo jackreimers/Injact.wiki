@@ -14,7 +14,6 @@
 ### [🔨 Bind<TConcrete>](bindings#-bindtconcrete)
 ### [🔨 Bind<TInterface, TConcrete>](bindings#-bindtinterface-tconcrete)
 ### [🔨 BindFactory<TFactory, TObject>](bindings#-bindfactorytfactory-tobject)
-### [🔨 BindFactory<TInterface, TFactory, TObject>](bindings#-bindfactorytinterface-tfactory-tobject)
 ### [🔨 WhenInjectedInto<TValue>](bindings#bindings#-wheninjectedintotvalue)
 ### [🔨 FromInstance](bindings#frominstance)
 ### [🔨 FromNode](bindings#fromnode)
