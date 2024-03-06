@@ -37,7 +37,7 @@ public class MyClass
 
 In the above example, provided the required binding is set up, `MyClass` will be injected with an instance of `IClass` when it is created.
 
-### Field Injection
+#### Field Injection
 Decorate a field with `[Inject]` or `[InjectOptional]` to have it injected into.
 
 ```csharp
