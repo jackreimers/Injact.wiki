@@ -17,7 +17,7 @@ Settings can be set in the Context to control how the container behaves.
 - Leave empty if using `Search for Nodes`.
 
 #### Installers  
-- A list of the node installers to be used by the context, see [Installers](Installers) for more information.
+- A list of the node installers to be used by the context, see [Installers](installers) for more information.
 - Leave empty if using `Search for Installers`.
 
 #### Log Debugging
