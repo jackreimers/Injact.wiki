@@ -32,7 +32,7 @@ public class MyClass
 ```
 
 Only **one** of each type can be passed to create, for example you cannot pass two `int` values.  
-Consider wrapping your configuration in a wrapper class as below if you require this.
+Consider wrapping your configuration in a wrapper class like the example below if you require this.
 
 ```csharp
 public class MyWrapperClass
