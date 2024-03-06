@@ -11,5 +11,3 @@
 ### [🔨 Bindings](bindings)
 ### [💉 Injection](injection)
 ### [🏭 Factories](factories)
-
-# Advanced
