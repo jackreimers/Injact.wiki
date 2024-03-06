@@ -10,3 +10,4 @@
 ### [🧰 Installers](installers)
 ### [🔨 Bindings](bindings)
 ### [💉 Injection](injection)
+### [🏭 Factories](factories)
