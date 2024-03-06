@@ -1,2 +1,2 @@
 # Overview
-## Getting Started
+[❓ About Injact](Home#-about-injact)
