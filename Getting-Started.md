@@ -7,7 +7,7 @@
 The context acts as the root of the dependency injection container, it is responsible for creating the container and binding installers to it.  
 There should never be more than one context in a scene.
 
-### ⚙️ Settings 
+## ⚙️ Settings 
 `Search For Nodes`  
 - If enabled, Injact will search for all nodes in the scene and attempt to inject into them.  
 - Default: `true`
