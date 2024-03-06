@@ -8,11 +8,11 @@ There are two types of installers used to bind dependencies to the container.
 - Intended for binding Godot nodes to the container, but can also be used for native C# classes.
 - Interacts with the Godot editor and must exist as a node in the scene tree.
 
-## ✨ Creating an Installer
+### ✨ Creating an Installer
 1. Create a new class that inherits from `Installer` or `NodeInstaller`.
 2. Override the `InstallBindings` method.
 
-## ✨ Creating Bindings
+### ✨ Creating Bindings
 Classes can be bound to containers using the following syntax.
 
 ```csharp
