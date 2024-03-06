@@ -1,4 +1,24 @@
-When binding classes or objects you can use chained methods to specify how the object should be bound to the container.  
+When binding classes or objects you can use chained methods to specify how the object should be bound to the container from within your [installer](installers).  
+
+```csharp
+public class MyInstaller : Installer
+{
+    public MyInstaller(DiContainer container) 
+        : base(container) { }
+
+    public override void InstallBindings()
+    {
+        Container
+            .Bind<MyClass>
+            .AsSingleton()
+            .Finalise();
+    }
+}
+```
+
+> **Warning**  
+> You **must** call `Finalise` on each binding.  
+
 Below are all the available methods and their use cases.
 
 ### Bind\<TConcrete\>  
