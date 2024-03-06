@@ -45,11 +45,9 @@ public override void InstallBindings()
 ```
 
 ### BindFactory\<TFactory, TObject\>
-Used to bind a factory to the container.
+Used to bind a [factory](factories) to the container.
 - `TFactory` must be a class that inherits from `Factory<TObject>` and **cannot** be an interface.
 - `TObject` is the object the factory will create.
-
-See [Factories](#-factories) for more information.
 
 ### WhenInjectedInto\<TValue>
 Used to control what classes a binding can be resolved by. 
