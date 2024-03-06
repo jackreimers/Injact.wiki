@@ -11,8 +11,8 @@
 ### [✨ Creating Bindings](installers#-creating-bindings)
 
 # Bindings
-### [🔨 Bind<TConcrete>](bindings#-bind<tconcrete>)
-### [🔨 Bind<TInterface, TConcrete>](bindings#-bind<tinterface,-tconcrete>)
-### [🔨 BindFactory<TFactory, TObject>](bindings#-bindfactory<tfactory,-tobject>)
+### [🔨 Bind<TConcrete>](bindings#-bindtconcrete)
+### [🔨 Bind<TInterface, TConcrete>](bindings#-bindtinterface-tconcrete)
+### [🔨 BindFactory<TFactory, TObject>](bindings#-bindfactorytfactory-tobject)
 ### [](bindings#)
 ### [](bindings#)
