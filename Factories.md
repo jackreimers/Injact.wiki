@@ -59,6 +59,6 @@ public class MyClass
 ```
 
 ### Custom Factories
-If you need to create a factory that does something more complex than just creating an object, you can create a custom factory by inheriting from `Factory<T>` and overriding the `Create()` method, or implementing `IFactory<T>`.
+If you need to create a factory that does something more complex than just creating an object, you can create a custom factory by creating a type that implements `IFactory<T>`.
 
 You will need to manually bind your custom factory to the container before using it.
