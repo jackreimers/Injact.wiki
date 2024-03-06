@@ -1,22 +1,22 @@
 Injact supports constructor, field, property and method injection via the `[Inject]` and `[InjectOptional]` attributes.  
 There are different use cases for each type, but ultimately it is up to you which you use.
 
-#### Attributes
+### Attributes
 - If the requested type is not found when using `[Inject]` an exception will be thrown.
 - If the requested type is not found when using `[InjectOptional]` the injected value will be null and no exception will be thrown.
 
-#### Key Points
+### Key Points
 - Injection occurs on `_EnterTree()`. 
 - You should not attempt to access injected values until or after `_Ready()`.
 - Fields, properties and methods **do not** need to be public to be injected into.
 - Properties **do not** need a setter to be injected into.
 - Fields **can** be injected into if they are readonly. 
 
-#### Limitations️
+### Limitations️
 - Constructor injection **is not** supported for Godot nodes.
 - Injection will not occur if an object is created using `new` instead of being created by the container - a [factory](factories) must be used.
 
-#### Constructor Injection
+### Constructor Injection
 > **Warning**  
 > Constructor injection **is not** supported for Godot nodes.
 
@@ -37,7 +37,7 @@ public class MyClass
 
 In the above example, provided the required binding is set up, `MyClass` will be injected with an instance of `IClass` when it is created.
 
-#### Field Injection
+### Field Injection
 Decorate a field with `[Inject]` or `[InjectOptional]` to have it injected into.
 
 ```csharp
@@ -47,7 +47,7 @@ public class MyClass : Node
 }
 ```
 
-#### Property Injection
+### Property Injection
 > **Note**  
 > Properties can be injected into regardless of whether or not they have a setter.  
 
@@ -62,7 +62,7 @@ public class MyClass : Node
 }
 ```
 
-#### Method Injection
+### Method Injection
 Decorate a method of any type or name with `[Inject]` or `[InjectOptional]` to have it injected into.
 
 ```csharp
