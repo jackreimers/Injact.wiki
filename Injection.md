@@ -48,7 +48,7 @@ public class MyClass : Node
 ```
 
 ### Property Injection
-> **Note**  
+> [!NOTE]  
 > Properties can be injected into regardless of whether or not they have a setter.  
 
 Decorate a property with `[Inject]` or `[InjectOptional]` to have it injected into.
