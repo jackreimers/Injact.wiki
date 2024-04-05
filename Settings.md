@@ -8,7 +8,7 @@ Settings can be set in the Context to control how the container behaves.
 - If enabled, Injact will search for installers in the scene and add them to the context.
 - Default: `false`
 
-> **Note**  
+> [!NOTE]  
 > If you are using `Inject Into Nodes` or `Search For Installers` the container will need to search the entire scene tree which will not be performant on larger projects.  
 > Consider manually setting nodes and installers if you are experiencing performance issues.
 
