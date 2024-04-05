@@ -17,7 +17,7 @@ There are different use cases for each type, but ultimately it is up to you whic
 - Injection will not occur if an object is created using `new` instead of being created by the container - a [factory](factories) must be used.
 
 ### Constructor Injection
-> **Warning**  
+> [!WARNING] 
 > Constructor injection **is not** supported for Godot nodes.
 
 When using constructor injection you do not need to add a `[Inject]` attribute to the constructor, unless you have multiple constructors.  
